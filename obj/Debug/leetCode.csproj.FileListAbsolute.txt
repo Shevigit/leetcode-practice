@@ -1,0 +1,8 @@
+C:\Users\This User\Videos\leetCode\leetCode\bin\Debug\leetCode.exe.config
+C:\Users\This User\Videos\leetCode\leetCode\bin\Debug\leetCode.exe
+C:\Users\This User\Videos\leetCode\leetCode\bin\Debug\leetCode.pdb
+C:\Users\This User\Videos\leetCode\leetCode\obj\Debug\leetCode.csproj.AssemblyReference.cache
+C:\Users\This User\Videos\leetCode\leetCode\obj\Debug\leetCode.csproj.SuggestedBindingRedirects.cache
+C:\Users\This User\Videos\leetCode\leetCode\obj\Debug\leetCode.csproj.CoreCompileInputs.cache
+C:\Users\This User\Videos\leetCode\leetCode\obj\Debug\leetCode.exe
+C:\Users\This User\Videos\leetCode\leetCode\obj\Debug\leetCode.pdb
